@@ -1,0 +1,48 @@
+:root {
+  --bg: #0e1a14;
+  --surface: #15261d;
+  --surface-border: #1f382b;
+  --primary: #52c486;
+  --text: #e6f5ec;
+  --text-muted: #94b8a3;
+  --accent: #ff8b7b;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  padding-bottom: 60px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0e1a14 0%, #15261d 100%);
+  border-bottom: 1px solid var(--surface-border);
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.hero-content { max-width: 800px; margin: 0 auto; }
+.eyebrow { color: var(--primary); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.85rem; margin-bottom: 8px; }
+h1 { font-size: 2.5rem; font-weight: 900; margin-bottom: 12px; }
+.lead { color: var(--text-muted); font-size: 1.15rem; }
+
+nav { display: flex; justify-content: center; gap: 16px; padding: 16px; background-color: var(--surface); border-bottom: 1px solid var(--surface-border); }
+nav a { color: var(--primary); text-decoration: none; font-weight: 600; padding: 6px 16px; border-radius: 20px; transition: background 0.2s; }
+nav a:hover { background-color: rgba(82, 196, 134, 0.15); }
+
+main { max-width: 800px; margin: 36px auto; padding: 0 24px; }
+article { background-color: var(--surface); border: 1px solid var(--surface-border); border-radius: 16px; padding: 32px; margin-bottom: 32px; }
+.meta { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 24px; }
+
+h2 { color: var(--primary); font-size: 1.6rem; margin-bottom: 20px; border-bottom: 1px solid var(--surface-border); padding-bottom: 10px; }
+h3 { color: var(--text); font-size: 1.15rem; margin: 24px 0 8px; }
+p, ul { margin-bottom: 16px; color: var(--text-muted); }
+ul { padding-left: 24px; }
+li { margin-bottom: 6px; }
+a { color: var(--primary); }
+
+footer { text-align: center; color: var(--text-muted); font-size: 0.85rem; padding-top: 24px; }
