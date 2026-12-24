@@ -44,7 +44,7 @@
         <li><strong>Kamera (`CAMERA`):</strong> Wird ausschließlich lokal zur optischen Erkennung von Produkt-Barcodes (GTIN) verwendet, wenn du den Barcode-Scanner nutzt. Es werden keine Kamerabilder gespeichert oder übertragen.</li>
         <li><strong>Benachrichtigungen (`POST_NOTIFICATIONS`):</strong> Werden optional verwendet, um dich lokal auf deinem Gerät an bald ablaufende Lebensmittel zu erinnern.</li>
       </ul>
-      <p>Storivio greift nicht auf Standort, Kontakte, Mikrofon, Fotos, Dateien oder Werbe-IDs zu.</p>
+      <p>Storivio selbst greift für seine Inventarfunktionen nicht auf Standort, Kontakte, Mikrofon, die Fotobibliothek oder persönliche Dateien zu. Die Kamera wird nur beim gewählten Barcode-Scan verwendet. Die getrennte Verarbeitung von Werbe-IDs und weiteren technischen Daten durch eingebundene SDKs wird unten beschrieben.</p>
 
       <h3>5. Produktkatalog & Open Food Facts Attribution</h3>
       <p>Storivio enthält einen lokal gebündelten Produktkatalog. Die Produktinformationen stammen aus <strong>Open Food Facts</strong> und werden unter den Bedingungen der <strong>Open Database License (ODbL) 1.0</strong> bereitgestellt.</p>
@@ -54,7 +54,7 @@
       <p>Sofern in den Android-Systemeinstellungen deines Smartphones das Android-Systembackup aktiviert ist, kann das Betriebssystem die lokalen App-Daten gesichert übertragen. AppsMakerDeluxe betreibt keinen eigenen Backup-Server und hat keinen Zugriff auf diese Sicherung.</p>
 
       <h3>7. Speicherdauer und Löschung</h3>
-      <p>Lokale Daten verbleiben auf deinem Gerät, bis du die App-Daten in den Android-Einstellungen löschst oder Storivio deinstallierst. Da keine serverseitigen Daten verarbeitet werden, existiert kein Remote-Konto zur Löschung.</p>
+      <p>Lokale Daten verbleiben auf deinem Gerät, bis du die App-Daten in den Android-Einstellungen löschst oder Storivio deinstallierst. AppsMakerDeluxe betreibt kein Remote-Konto für deine lokalen Inventardaten. Die getrennte technische Datenverarbeitung durch Google AdMob und ML Kit bleibt davon unberührt.</p>
 
       <h3>8. Kinder und Jugendliche</h3>
       <p>Die Aussage bezieht sich nur auf die App-Funktionen: Die kostenlose Google-Play-Version zeigt Werbung über Google AdMob. Das SDK kann Daten erheben und mit Google teilen; Einzelheiten stehen unten.</p>
@@ -81,7 +81,7 @@
         <li><strong>Camera (`CAMERA`):</strong> Used solely for local on-device barcode recognition when using the scanner. No photos are stored or transmitted.</li>
         <li><strong>Notifications (`POST_NOTIFICATIONS`):</strong> Optionally used to notify you locally about upcoming product expiry dates.</li>
       </ul>
-      <p>Storivio does not access location, contacts, microphone, photos, personal files, or advertising identifiers.</p>
+      <p>Storivio itself does not access location, contacts, the microphone, the photo library or personal files for its inventory features. The camera is used only when barcode scanning is selected. The separate processing of advertising identifiers and other technical data by integrated SDKs is described below.</p>
 
       <h3>5. Open Food Facts Attribution</h3>
       <p>Storivio includes a bundled offline product catalog sourced from <strong>Open Food Facts</strong> under the terms of the <strong>Open Database License (ODbL) 1.0</strong>.</p>
@@ -90,7 +90,7 @@
       <p>If Android system backup or device transfer is active on your device, Android may back up local preferences and inventory data through your chosen backup provider. AppsMakerDeluxe operates no backup server and has no access to that backup.</p>
 
       <h3>7. Retention & Deletion</h3>
-      <p>Local data remains stored until you clear app data in Android system settings or uninstall Storivio. Because AppsMakerDeluxe receives no app data and provides no remote user account, there is no server-side user data to delete.</p>
+      <p>Local data remains stored until you clear app data in Android system settings or uninstall Storivio. AppsMakerDeluxe does not provide a remote account for your local inventory data. Separate technical data processing by Google AdMob and ML Kit is unaffected.</p>
 
       <h3>8. Children and Teenagers</h3>
       <p>This statement applies only to the app features: the Google Play Free version displays ads through Google AdMob. The SDK may collect and share data with Google; details are below.</p>
@@ -103,6 +103,7 @@
 
 
 
+<section id="mlkit-data-disclosure"><h2>Barcode-Erkennung mit der Kamera (Google ML Kit) / Camera barcode scanning (Google ML Kit)</h2><p>Wenn du die Barcode-Scan-Funktion auswählst und den Kamerazugriff erlaubst, verarbeitet Storivio das Kamerabild mit Google ML Kit direkt auf deinem Gerät, um den Barcode auszulesen. Google gibt an, dass die Bildinhalte und Scan-Ergebnisse dabei nicht an seine Server übermittelt werden. Das ML-Kit-SDK kann unabhängig von der Werbeeinwilligung technische Daten an Google senden, beispielsweise Geräte- und App-Informationen, eine installationsbezogene Kennung, Bildformat, Auflösung, Verarbeitungsdauer, Eingabe- und Ausgabegröße sowie Ereignis- und Fehlerdaten. Google verwendet sie zur Diagnose, Leistungsanalyse, Wartung und Verbesserung der Scan-Funktion sowie zur Missbrauchsprävention. Die Datenübertragung erfolgt laut Google verschlüsselt über HTTPS. Informationen: <a href="https://developers.google.com/ml-kit/terms">Google ML Kit – Bedingungen und Datenschutz</a> und <a href="https://policies.google.com/privacy">Google-Datenschutzerklärung</a>.</p><p>When you select the barcode-scanning feature and grant camera access, Storivio processes the camera image with Google ML Kit on your device to read the barcode. Google states that the image content and scan results are not transferred to its servers. Separately from advertising consent, the ML Kit SDK may send technical data to Google, such as device and app information, an installation-related identifier, image format, resolution, processing time, input and output size, and event and error information. Google uses this data for diagnostics, performance analysis, maintenance and improvement of the scanning feature, and abuse prevention. According to Google, data is transmitted using encrypted HTTPS. Further information: <a href="https://developers.google.com/ml-kit/terms">Google ML Kit terms and privacy</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p></section>
 <section id="admob-data-disclosure"><h2>Werbung, Daten und Einwilligung (Google AdMob) / Advertising, data and consent (Google AdMob)</h2><p>Stand: 4. Dezember 2026. Die kostenlose Google-Play-Version von Storivio zeigt Werbung über Google AdMob. Das Google Mobile Ads SDK kann Daten wie den ungefähren Standort aus der IP-Adresse, App-Interaktionen, Diagnosedaten (einschließlich Leistungs- und Absturzdaten) sowie Geräte- und Konto-IDs erheben und mit Google teilen. Diese Daten werden für Werbung, Analyse und Betrugsprävention verwendet. Google gibt an, dass die Übertragung verschlüsselt erfolgt. Googles User Messaging Platform (UMP) verwaltet die anwendbaren Einwilligungsoptionen. Weitere Informationen: <a href="https://policies.google.com/privacy">Googles Datenschutzerklärung</a> und <a href="https://appsmakerdeluxe.com/storivio-terms/">Nutzungsbedingungen</a>.</p><p>Updated 4 December 2026. The Google Play Free version of Storivio displays ads through Google AdMob. The Google Mobile Ads SDK may collect and share data such as approximate location derived from IP address, app interactions, diagnostics (including performance and crash data), and device/account identifiers. These data are used for advertising, analytics, and fraud prevention. Google states that data are encrypted in transit. Google's User Messaging Platform (UMP) manages applicable consent choices. See Google's <a href="https://policies.google.com/privacy">Privacy Policy</a> and the <a href="https://appsmakerdeluxe.com/storivio-terms/">Terms of Use</a>.</p></section>
 </main>
 
